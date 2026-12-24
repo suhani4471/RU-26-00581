@@ -1,0 +1,35 @@
+{
+  "name": "Suhani jaiswal",
+  "title": "Web Developer | B.Tech CSE Student",
+  "rollNumber": "RU-26-00581",
+  "about": "I am a B.Tech Computer Science and Engineering student at Rungta International Skills University, Bhilai, passionate about designing responsive websites and solving real-world problems with code.",
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science & Engineering",
+      "institution": "Rungta International Skills University, Bhilai",
+      "year": "2026"
+    },
+    {
+      "degree": "Higher Secondary (12th)",
+      "institution": "Krishna higher secondary school",
+      "year": "2025"
+    },
+    {
+      "degree": "Secondary School (10th)",
+      "institution": "Krishna higher secondary school",
+      "year": "2023"
+    }
+  ],
+  "skills": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "Git & GitHub",
+    "Responsive Design"
+  ],
+  "contact": {
+    "email": "suhani.jaiswal@rungta.org",
+    "github": "https://github.com/suhani4471",
+    "githubUsername": "suhani4471"
+  }
+}
