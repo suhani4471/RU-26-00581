@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Student Card</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #eef2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+        /* CSS Box Model + Flexbox */
+        .student-card {
+            background-color: #ffffff;
+            border: 2px solid #2980b9;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 15px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            max-width: 550px;
+            width: 100%;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        /* Hover Effect */
+        .student-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+        .student-photo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #3498db;
+        }
+        .student-info h2 {
+            margin: 0 0 8px 0;
+            color: #2c3e50;
+        }
+        .student-info p {
+            margin: 4px 0;
+            color: #555;
+            font-size: 15px;
+        }
+        /* Media Query for Responsiveness */
+        @media (max-width: 500px) {
+            .student-card {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="student-card">
+        <img src="" alt="Student Photo" class="student-photo">
+        <div class="student-info">
+            <h2>Suhani Jaiswal</h2>
+            <p><strong>Course:</strong> B.Tech (CSE)</p>
+            <p><strong>University:</strong> Rungta International Skills University</p>
+            <p><strong>Semester:</strong> 1st Semester</p>
+            <p><strong>Roll No:</strong> RU-26-00581</p>
+        </div>
+    </div>
+</body>
+</html>
