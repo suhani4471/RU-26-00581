@@ -12,6 +12,3 @@
 - **Unit-3:** Responsive Student Information Card (`CSS Flexbox & Media Queries`)
 - **Unit-4:** Interactive Simple Calculator (`HTML, CSS & JavaScript`)
 - **Unit-5:** Personal Portfolio Website (`Deployed via GitHub Pages`)
-
-## Live Portfolio Link (Unit 5)
-https://yourusername.github.io/YourRollNumber/Unit-5/
